@@ -8,13 +8,13 @@ Este es el resultado del primer sprint (17/02/2026 - 02/03/2026) del proyecto.
 
 ### Funcionalidades implementadas
 
-- ✅ Proyecto React + Vite configurado
-- ✅ Tailwind CSS implementado con paleta personalizada
-- ✅ React Router configurado
-- ✅ Componente Encabezado (Header) con navegación responsive
-- ✅ Componente PieDePagina (Footer) con información de contacto
-- ✅ Componente Diseno (Layout) para estructura de páginas
-- ✅ Página de Inicio con hero section y características
+- Proyecto React + Vite configurado
+- Tailwind CSS implementado con paleta personalizada
+- React Router configurado
+- Componente Encabezado (Header) con navegación responsive
+- Componente PieDePagina (Footer) con información de contacto
+- Componente Diseno (Layout) para estructura de páginas
+- Página de Inicio con hero section y características
 
 ### Tecnologías utilizadas
 
@@ -68,7 +68,12 @@ code-jalisco-sprint1/
 
 ---
 
+**Asignatura**: Proyecto VII
 **Equipo de desarrollo:** CODE Jalisco  
 **Sprint:** 1 de 4  
 **Fecha:** Febrero 2026
+**Integrantes:**
+- Héctor Armando Salazar Andrade
+- Sergio Iván Nápoles Chávez
+- José David Custodio Vega
 
